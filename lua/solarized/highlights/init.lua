@@ -110,7 +110,7 @@ M.set_highlight = function(colors, config)
   --   { transparent = config.transparent.enabled }
   -- )
   nvim_set_hl('Folded', { fg = colors.base0, bg = colors.base02 })
-  nvim_set_hl('FoldColumn', { fg = colors.base0, bg = colors.base04 })
+  nvim_set_hl('FoldColumn', { fg = colors.base0, bg = 'NONE' })
   -- nvim_set_hl(
   --   'SignColumn',
   --   { fg = colors.base01, bg = colors.base02 },

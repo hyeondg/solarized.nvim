@@ -35,6 +35,8 @@ describe('Gutter backgrounds', function()
             'LineNrAbove',
             'LineNrBelow',
             'CursorLineNr',
+            'FoldColumn',
+            'CursorLineFold',
           }
           for _, group in ipairs(gutter_groups) do
             local hl = get_hl(group)
