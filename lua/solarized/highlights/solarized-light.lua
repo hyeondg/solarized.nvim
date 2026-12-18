@@ -51,26 +51,15 @@ M.set_highlight = function(colors, config)
     colors = vim.tbl_extend('force', colors, config.on_colors(colors, color))
   end
 
+  -- Match Solarized Light — Enhanced Contrast's 16 ANSI colors in Kitty.
   local term = {
-    'base4',
-    'red',
-    'green',
-    'yellow',
-    'magenta',
-    'violet',
-    'cyan',
-    'base1',
-    'base1',
-    'orange',
-    'green',
-    'yellow',
-    'blue',
-    'red',
-    'green',
-    'base1',
+    '#354b54', '#b83e36', '#587d28', '#a07816',
+    '#176da3', '#94559e', '#168078', '#657b83',
+    '#87938f', '#d14b40', '#719b36', '#b58b20',
+    '#268bd2', '#b46bb0', '#249c91', '#93a1a1',
   }
   for index, key in ipairs(term) do
-    vim.g['terminal_color_' .. index - 1] = colors[key]
+    vim.g['terminal_color_' .. index - 1] = key
   end
 
   local solarized_light = require 'solarized.variants.solarized-light'
@@ -172,7 +161,7 @@ M.set_highlight = function(colors, config)
   nvim_set_hl('TabLineFill', { fg = colors.base0, bg = colors.base2 })
   nvim_set_hl('TabLineSel', { fg = colors.base0, bg = colors.base3 })
   nvim_set_hl('Title', { fg = colors.blue })
-  nvim_set_hl('Visual', { fg = colors.magenta, bg = colors.mix_magenta, bold = true })
+  nvim_set_hl('Visual', { fg = colors.base02, bg = colors.mix_base1 })
   nvim_set_hl('VisualNOS', { link = 'Visual' })
   nvim_set_hl('warningMsg', { fg = colors.diag_warning })
   nvim_set_hl('Whitespace', { fg = colors.base01 })

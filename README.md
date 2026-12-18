@@ -236,6 +236,25 @@ require('solarized').setup {
 }
 ```
 
+## Solarized Light — Enhanced Contrast
+
+The default Solarized **light** palette is tuned for higher text contrast and
+more distinct syntax colors, matching the accompanying Kitty terminal variant.
+The editor uses an ivory background (`#fdf6e3`), slate foreground
+(`#465b65`), sage selection (`#dedfce`), and chromatic accent colors.
+Dark mode and the optional Selenized palette are unchanged.
+
+```lua
+vim.o.termguicolors = true
+vim.o.background = 'light'
+require('solarized').setup { palette = 'solarized' }
+vim.cmd.colorscheme 'solarized'
+```
+
+Neovim's `terminal_color_0` through `terminal_color_15` also match the
+Enhanced Contrast Kitty ANSI colors when this palette is active. For a
+consistent appearance, use the same colors in the terminal emulator.
+
 ## Config Transparency
 
 By default, transparency is turned off, but you can easily enable it and

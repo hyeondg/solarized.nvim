@@ -22,7 +22,7 @@ if vim.o.background == 'dark' then
     },
   }
 else
-  local palette = require 'solarized.palette'
+  local palette = require 'solarized.palette.solarized-light'
   local c = palette.solarized
   return {
     normal = {
