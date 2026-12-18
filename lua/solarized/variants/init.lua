@@ -20,11 +20,7 @@ M.set_variant = function(opts)
       transparent = config.transparent.enabled,
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
-    nvim_set_hl(
-      'SignColumn',
-      { fg = colors.base1, bg = colors.base02 },
-      { transparent = config.transparent.enabled }
-    )
+    nvim_set_hl('SignColumn', { fg = colors.base1, bg = 'NONE' })
     nvim_set_hl(
       'LineNr',
       { fg = colors.base01, bg = colors.base02 },
@@ -94,7 +90,7 @@ M.set_variant = function(opts)
       transparent = config.transparent.enabled,
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
-    nvim_set_hl('SignColumn', { link = 'Normal' })
+    nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
     nvim_set_hl(
       'LineNr',
       { fg = colors.base01, bg = colors.base03 },
@@ -164,7 +160,7 @@ M.set_variant = function(opts)
       transparent = config.transparent.enabled,
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
-    nvim_set_hl('SignColumn', { link = 'Normal' })
+    nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
     nvim_set_hl(
       'LineNr',
       { fg = colors.base01, bg = colors.base03 },
@@ -234,7 +230,7 @@ M.set_variant = function(opts)
       transparent = config.transparent.enabled,
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
-    nvim_set_hl('SignColumn', { link = 'Normal' })
+    nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
     nvim_set_hl(
       'LineNr',
       { fg = colors.base01, bg = colors.base03 },
