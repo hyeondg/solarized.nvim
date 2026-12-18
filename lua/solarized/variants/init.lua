@@ -21,16 +21,8 @@ M.set_variant = function(opts)
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
     nvim_set_hl('SignColumn', { fg = colors.base1, bg = 'NONE' })
-    nvim_set_hl(
-      'LineNr',
-      { fg = colors.base01, bg = colors.base02 },
-      { transparent = config.transparent.enabled }
-    )
-    nvim_set_hl(
-      'CursorLineNr',
-      { fg = colors.cyan, bg = colors.mix_cyan, bold = true },
-      { transparent = config.transparent.enabled }
-    )
+    nvim_set_hl('LineNr', { fg = colors.base01, bg = 'NONE' })
+    nvim_set_hl('CursorLineNr', { fg = colors.cyan, bg = 'NONE', bold = true })
 
     -- SYNTAX :h group-name
     -- Property, Parameter, TagAttribute, TagDelimiter <-- custom
@@ -91,16 +83,8 @@ M.set_variant = function(opts)
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
     nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
-    nvim_set_hl(
-      'LineNr',
-      { fg = colors.base01, bg = colors.base03 },
-      { transparent = config.transparent.enabled }
-    )
-    nvim_set_hl(
-      'CursorLineNr',
-      { fg = colors.yellow, bg = colors.mix_yellow, bold = true },
-      { transparent = config.transparent.enabled }
-    )
+    nvim_set_hl('LineNr', { fg = colors.base01, bg = 'NONE' })
+    nvim_set_hl('CursorLineNr', { fg = colors.yellow, bg = 'NONE', bold = true })
 
     -- SYNTAX :h group-name
     -- Property, Parameter, TagAttribute, TagDelimiter <-- custom
@@ -161,16 +145,8 @@ M.set_variant = function(opts)
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
     nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
-    nvim_set_hl(
-      'LineNr',
-      { fg = colors.base01, bg = colors.base03 },
-      { transparent = config.transparent.enabled }
-    )
-    nvim_set_hl(
-      'CursorLineNr',
-      { fg = colors.orange, bg = colors.mix_orange, bold = true },
-      { transparent = config.transparent.enabled }
-    )
+    nvim_set_hl('LineNr', { fg = colors.base01, bg = 'NONE' })
+    nvim_set_hl('CursorLineNr', { fg = colors.orange, bg = 'NONE', bold = true })
 
     -- SYNTAX :h group-name
     -- Property, Parameter, TagAttribute, TagDelimiter <-- custom
@@ -231,16 +207,8 @@ M.set_variant = function(opts)
     })
     nvim_set_hl('FloatTitle', { fg = colors.mix_blue, bg = colors.blue })
     nvim_set_hl('SignColumn', { fg = colors.base0, bg = 'NONE' })
-    nvim_set_hl(
-      'LineNr',
-      { fg = colors.base01, bg = colors.base03 },
-      { transparent = config.transparent.enabled }
-    )
-    nvim_set_hl(
-      'CursorLineNr',
-      { fg = colors.magenta, bg = colors.mix_magenta, bold = true },
-      { transparent = config.transparent.enabled }
-    )
+    nvim_set_hl('LineNr', { fg = colors.base01, bg = 'NONE' })
+    nvim_set_hl('CursorLineNr', { fg = colors.magenta, bg = 'NONE', bold = true })
 
     -- SYNTAX :h group-name
     -- Property, Parameter, TagAttribute, TagDelimiter <-- custom
